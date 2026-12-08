@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import Script from "next/script";
 import { Checklist, Faq, ServiceCards } from "@/components/Blocks";
 import { Arrow } from "@/components/Icons";
 import { children, faqs, find, getPage, lists, paras } from "@/lib/content";
@@ -190,6 +191,16 @@ export default function Home() {
               <Link className="lbtn dark" href="/product/soothex-pain-relief-oil/">View product <Arrow /></Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* GOOGLE REVIEWS (Elfsight widget) */}
+      <section className="block" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <span className="tag">Reviews</span>
+          <h2>What Our Patients <em>Say on Google</em></h2>
+          <div className="elfsight-app-2c6fa7fb-40c3-4e16-89b3-99fb0e748441" data-elfsight-app-lazy />
+          <Script src="https://elfsightcdn.com/platform.js" strategy="lazyOnload" />
         </div>
       </section>
 
